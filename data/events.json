@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "events": [
     {
       "title_zh": "周杰伦「粉色 墨尔本 嘉年华Ⅱ」世界巡回演唱会",
@@ -3979,6 +3979,48 @@
       "link_ok": true,
       "link_note": null,
       "image": "https://imgcache.dealmoon.com/thumbimg.dealmoon.com/au2611/dealmoon/0c6/2e3/2ef/c349038e52c4a6e0a4028c3x1086x1448x1993.png_480_0_3_98e4.png"
+    },
+    {
+      "title_zh": "候场邀约|步惊云专场《母老虎》- 2月14日墨尔本站",
+      "title_en": null,
+      "artist": "步惊云",
+      "category": "脱口秀",
+      "city": "墨尔本",
+      "venue": "The Capitol",
+      "date": "2027-02-14",
+      "time": "19:30",
+      "recurrence": null,
+      "price": null,
+      "ticket_platform": "Eventbrite",
+      "ticket_url": null,
+      "status": "announced",
+      "source_url": "https://www.eventbrite.com.au/o/loadingzone-comedy-75417874333",
+      "verified": false,
+      "added": "2026-12-09",
+      "link_ok": true,
+      "link_note": null,
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188051314%2F1908843963573%2F1%2Foriginal.20260702-013112?w=2000&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;rect=0%2C1332%2C8192%2C1408&amp;s=133a889db1bbf169cc3c7d81764056d1"
+    },
+    {
+      "title_zh": "候场邀约|步惊云专场《母老虎》- 2月19日悉尼站",
+      "title_en": null,
+      "artist": "步惊云",
+      "category": "脱口秀",
+      "city": "悉尼",
+      "venue": "Wesley Conference Centre",
+      "date": "2027-02-19",
+      "time": "19:30",
+      "recurrence": null,
+      "price": null,
+      "ticket_platform": "Eventbrite",
+      "ticket_url": null,
+      "status": "announced",
+      "source_url": "https://www.eventbrite.com.au/o/loadingzone-comedy-75417874333",
+      "verified": false,
+      "added": "2026-12-09",
+      "link_ok": true,
+      "link_note": null,
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188051314%2F1908843963573%2F1%2Foriginal.20260702-013112?w=2000&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;rect=0%2C1332%2C8192%2C1408&amp;s=133a889db1bbf169cc3c7d81764056d1"
     }
   ]
 }
