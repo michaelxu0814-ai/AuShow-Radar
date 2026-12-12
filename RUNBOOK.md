@@ -1574,3 +1574,33 @@ Loadingzone 挂 OPEN，**实际可用只剩 2 条**：周杰伦悉尼站（11-21
 - **12-01 → 12-10 连续多日无产出**：`automation/logs/` 与 EXCEPTIONS 尾部显示 12-01 起多日
   "没有产出新的 NNN-xhs-copy.md"（周限额 / session limit 等），今天 077 是 12 月该线第一篇
   成稿，请知悉此前空窗非选题问题、非底料问题。
+
+### 2026-12-12（周六，场馆攻略位）——✅ 产出第 078 篇
+
+- **结论**：今天正常产出 078。选题=场馆攻略，场馆=Club Voltaire（墨尔本 North Melbourne，
+  verified 条目「候场喜剧 Loadingzone Comedy 开放麦(墨尔本,常驻)」的 venue），该馆第三讲，
+  角度=「进去之后场内/视野——50 座的剧场到底有多小」，用官网 HIRE 页 DIMENSIONS 的四个
+  尺寸（50 座+吧台 / 房间 50㎡ / 舞台 6.5m×3m / 层高 3-4m）成稿。
+- **取法**：按"最久没被写过"取 Club Voltaire（050, 2026-10-10，63 天前），8 座场馆排序
+  无偏离；前两讲 023（怎么找到/怎么去）、050（散场怎么回家）均未写过场内尺寸，角度零重叠。
+- **底料算术（12-12 与 12-11 相同，无改善）**：`data/events.json` 仍是 8 条 `verified=true`、
+  全部 `added=2026-07-03`（五个月零增量）。6 条演出日已过、Loadingzone 字段漂移未修、
+  AKMU 平台失真。本选题不消耗单场安利池、只取 venue 字段，故不受上述问题影响，可正常成稿。
+- **🟢 场馆官网今日仍在线，五页口径核对**：DIMENSIONS（FLOOR 50m² / STAGE 6.5m x 3m /
+  CEILING 3-4m）与 "intimate bar and 50 seat theatre space ... since 2003" 逐字取自
+  hire/about 页；"没售罄的场次门口可买"取自 your-visit 页。官网演出时段页脚 "7pm–11pm"
+  与 contact 页 "7pm–10.30pm" 两个版本自相矛盾，故全文不写时间（沿用 050）。
+- **🟡 Loadingzone 主办方页现状**：Eventbrite 主办方页今日(12-12) Upcoming 仅步惊云两场
+  （The Capitol / Wesley Conference Centre），均非 Club Voltaire 开放麦、均非 verified，
+  一处不写；正文/P3 卡直说"暂没挂出在 Club Voltaire 的下一场开放麦"，不暗示有票。
+- **fact-audit**：RED=0 CHECKED=12 SOURCES-CITED=12（全 GREEN，无 AMBER/RED）。无 RED，
+  未卡第 4 步。
+
+### ⚠️ 治理提醒（按宪法只提醒、不阻塞）
+
+- **AuShow 杀死标准时钟已逾期 34 天**：`PORTFOLIO.md` 记 2026-11-08 到期，今日 12-12 仍未裁决。
+  按"发布数不达标则判执行失败、不算市场证伪、不得据此续命"口径，**需用户正面裁决（续／杀／改 KPI）**。
+- **`PORTFOLIO.md` 最后评审 2026-09-06，已 97 天**，远超 14 天节律，建议先跑 `/portfolio-review`。
+- **070 孤儿件仍未处理**：`content/cards/070/` 仍不存在（文案在、HTML 未建、从未渲染推送）。
+- **12 月产出恢复中**：12-11 产出 077、12-12 产出 078，连续两天正常成稿；此前 12-01→12-10
+  空窗（周限额 / session limit）已结束。
