@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "events": [
     {
       "title_zh": "周杰伦「粉色 墨尔本 嘉年华Ⅱ」世界巡回演唱会",
@@ -4147,6 +4147,27 @@
       "link_ok": true,
       "link_note": null,
       "image": "https://pbs.twimg.com/profile_images/1699253887725916160/jhod5IR-_400x400.jpg"
+    },
+    {
+      "title_zh": "Neo-Classica: Anime Nocturne 动漫之夜",
+      "title_en": "Neo-Classica: Anime Nocturne",
+      "artist": null,
+      "category": "音乐会",
+      "city": "悉尼",
+      "venue": null,
+      "date": null,
+      "time": null,
+      "recurrence": null,
+      "price": null,
+      "ticket_platform": null,
+      "ticket_url": null,
+      "status": "tbc",
+      "source_url": "https://www.xiaohongshu.com/user/profile/67dd3a43000000000d0095f5",
+      "verified": false,
+      "added": "2027-01-02",
+      "link_ok": true,
+      "link_note": null,
+      "image": null
     }
   ]
 }
